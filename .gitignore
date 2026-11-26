@@ -1,0 +1,3 @@
+# Local build output from `MAKEFUN_OUTPUT_DIR=out node main.ts` — the
+# grader builds its own; this directory is never submitted.
+out/
